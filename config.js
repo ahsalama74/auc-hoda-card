@@ -8,8 +8,8 @@
 */
 window.CARD_CONFIG = {
   name: "Dr. Hoda El Kolaly",
-  title: "Assistant Professor",
-  program: "Marketing",
+  title: "Assistant Professor of Marketing",
+  program: "Co-Chair, Council of Onsi Sawiris School of Business",
   company: "Heikal Department of Management",
   location: "Cairo, Egypt",
 
