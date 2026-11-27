@@ -11,14 +11,14 @@ window.CARD_CONFIG = {
   title: "Assistant Professor",
   program: "Marketing",
   company: "Heikal Department of Management",
-  location: "",
+  location: "Cairo, Egypt",
 
   email: "hodaelkolaly@aucegypt.edu",
-  website: "",
+  website: "https://business.aucegypt.edu/departments/management",
 
   phone: "+20 122 211 0681",
   whatsapp: "",
   linkedin: "https://www.linkedin.com/in/hoda-e-5a90b55a/",
   whatsappMessage: "Hello Dr. Hoda, I would like to connect.",
-  cardUrl: "https://ahsalama74.github.io/hoda-card/"
+  cardUrl: "https://ahsalama74.github.io/auc-hoda-card/"
 };
